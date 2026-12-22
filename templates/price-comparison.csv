@@ -1,0 +1,4 @@
+product,model,condition,currency,delivery_location,merchant,item_price,shipping_price,pre_tax_total,offer_url,observed_date,notes
+Example wireless headphones,MODEL-1,new,USD,10001,Example Store A,129.99,0,129.99,,2026-12-22,Fictional example
+Example wireless headphones,MODEL-1,new,USD,10001,Example Store B,119.99,15,134.99,,2026-12-22,Fictional example
+Example wireless headphones,MODEL-1,new,USD,10001,Example Store C,109.99,,,,2026-12-22,Fictional example - shipping not confirmed
